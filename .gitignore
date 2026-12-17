@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.log
+.vscode/
+.idea/
+signaltwin_results/*.png
+signaltwin_results/rendered_scenario.txt

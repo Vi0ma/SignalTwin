@@ -1,0 +1,19 @@
+{
+  "frequency": 3500000000.0,
+  "area_center": [
+    0,
+    40,
+    1.5
+  ],
+  "area_size": [
+    200,
+    200
+  ],
+  "cell_size": [
+    5,
+    5
+  ],
+  "signal_threshold": -90,
+  "samples": 1000000,
+  "max_depth": 3
+}
